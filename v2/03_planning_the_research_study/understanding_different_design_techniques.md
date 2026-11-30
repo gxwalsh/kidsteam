@@ -38,11 +38,12 @@ When you are in the mid stage of design, you may have a working prototype that n
 ###### _This is usually iterative or evaluative._
 
 #### Late
-When you are in the late stages of design, you have done some testing of a prototype and it may be ready to launch 
+When you are in the late stages of design, you have done some testing of a prototype and it may be ready to launch.
 ###### _This is usually iterative or evaluative._
 
 ## FACIT PD Evaluation
-Another way to help determine the right technique for a session is to use the ***F***ramework for ***A***nalysis and ***C***reation of ***I***ntergenerational ***T***echniques for ***P***artipatory ***D***esign ([_FACIT PD_](https://www.researchgate.net/publication/236631644_FACIT_PD_A_Framework_for_Analysis_and_Creation_of_Intergenerational_Techniques_for_Participatory_Design)). 
+Another way to help determine the right technique for a session is to use the ***F***ramework for ***A***nalysis and ***C***reation of ***I***ntergenerational ***T***echniques for ***P***artipatory ***D***esign ([_FACIT PD_](https://www.researchgate.net/publication/236631644_FACIT_PD_A_Framework_for_Analysis_and_Creation_of_Intergenerational_Techniques_for_Participatory_Design)).
+>  Walsh, Greg & Foss, Elizabeth & Yip, Jason & Druin, Allison. (2013). FACIT PD: A Framework for Analysis and Creation of Intergenerational Techniques for Participatory Design. Conference on Human Factors in Computing Systems - Proceedings. 10.1145/2470654.2481400. 
 
 The framework states that there are ***2*** dimensions to consider for the intergerational participants, ***2*** dimensions of the design goal, and ***4*** dimensions of the techniques. This goes as follows:
 #### Intergenerational Participants
