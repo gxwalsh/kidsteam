@@ -3,6 +3,7 @@
 
 ## a.	Be flexible
 
+
 ### i.	Things can go awry
 
 ## b. 	Working With Different Participants
