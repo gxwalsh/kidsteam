@@ -64,6 +64,7 @@ Co-design asks adults and children to work as partners. The way you talk with ch
 1. Use everyday words in place of adult ones. Simpler Common words work better. For example,changing "transition" to "switch" (Lampman & Lawlor, n.d.).
 
 ## d.	Interacting encouragingly with children
+Children are still learning independence and confidence and thus, it's imperative to provide support, guidance and encouragement during the codesign sessions. Often times, a child may second guess or doubt their ideas as observed during our University of Baltimore codesign session with high school students from Baltimore. When this behavior is observed, provide support and positive affirmations to encourage the students to share their ideas with confidence. Creating this supportive structure will allow research facilitators to collaborate, iterate with students and build on their initial ideas. (Spinner)
 
 ### Example Interactions
 
