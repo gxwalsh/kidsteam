@@ -5,13 +5,13 @@ Ensure that all adults understand their roles and responsibilities before the ch
 | Role | What they do during the session | What not to do |
 | --- | --- | --- |
 | Lead facilitator | Welcomes everyone, introduces the design challenge, keeps time, and brings the small groups back together to present their ideas to the whole group (Guha, 2010) | Dominate group discussions or steer group decisions toward their own personal preferences without considering others' perspectives. |
-| Adult co-designer | Joins one small group and designs alongside the children as an equal partner (Walsh, 2011). Builds on children's ideas with prompts and offers ideas or follow-up questions to help the children explain their ideas more. | Giving children assignments (Druin, 2002) or judging the children's ideas |
+| Adult co-designer | Joins one small group and designs alongside the children as an equal partner (Walsh, 2011). Builds on children's ideas with prompts and offers ideas or follow-up questions to help the children explain their ideas more. | Assign tasks to children rather than actively participating in the design process (Druin, 2002) or judging the children's ideas |
 | Notetaker | Records quotes, activities and design ideas as they happen | Give design ideas. Notetaker should stay slightly outside the group to observe |
 | Big Ideas recorder (often the lead facilitator) | Writes the "Big Ideas" on a whiteboard while groups present. In Kidsteam this is usually an adult but sometimes a child (Walsh, 2011) | Leaving out ideas they personally don't like |
 | Photographer | Photographs artifacts in progress and at the end, labeled with group and time. Druin (2002) found children were uneasy when adults filmed them, so her team had children film other children instead | Stage children or rearrange their work for photographs, or capture images of children’s faces without appropriate consent. |
 | Children | Act as collaborative design partners while being themselves | |
  
-Work in small teams of about three or four people that mix children and adults. Never have one person be both the lead facilitator and the only notetaker because one of those jobs will get dropped.
+Organize participants into small, mixed groups of children and adults to encourage collaboration and ensure that each participant has opportunities to contribute. Never have one person be both the lead facilitator and the only notetaker because one of those jobs will get dropped.
 
 ## How children's roles are framed
 
@@ -25,19 +25,21 @@ Druin (2002) describes four roles children can play in the design of technology.
 | Design partner | Take part as equal partners with the adults | Throughout the whole design process |
 
 ## Notetaking
-Notes are your main data. Druin (2002) warns that simply asking children what they want will not give you the input you need, so the team has to watch and record what children do and say while they design. Notetaking should be a planned job and not only done if there is time.
+Notes are important ways to capture data. Druin (2002) warns that simply asking children what they want will not give you the input you need, so the team has to watch and record what children do and say while they design. Notetaking should be a planned job and not only done if there is time.
 
-Druin's (2002) team took adult notes in a table with columns for time, quotes, activities, activity patterns, roles and design ideas. For example:
+Druin's (2002) team took adult notes in a table with columns for time, quotes, activities, activity patterns, roles and design ideas. The following is an illustrative example adapted from Druin's framework:
  
 | Time | Quotes | Activities | Activity patterns | Roles | Design ideas |
 | --- | --- | --- | --- | --- | --- |
-| 10:12 | C2: "It should know when I'm sad and play my song" | C2 draws a robot with a speaker | Second child today to add music to a design | C2: Leader | A tool that notices feelings without being told |
+| 10:12 | C2: "It should know when I'm sad and play my song" | C2 draws a robot with a speaker | Second child today to add music to a design | C2: Collaborator | A tool that notices feelings without being told |
 
 - Use participant codes (C1, C2 for children; A1, A2 for adults), never full names.
-- Keep quotes and activities to exactly what you saw and heard. Save your own reading of it for the patterns, roles and design ideas columns. In Druin's format, "roles" means the role a child takes on during the activity, such as leader, learner or storyteller.
-- Add a time stamp every 5 to 10 minutes so notes line up with photos.
- 
-In Druin's (2002) team, children took notes by combining drawings with a little text, making cartoon-like flow charts. When the team compared children's notes with the adults' notes, the children's notes showed ideas the adults had overlooked.
+- Record direct quotes and observable activities accurately, without introducing personal assumptions or interpretations.
+- Identify roles based on observed behaviors, such as acting as a leader, learner, collaborator, or storyteller. 
+
+Druin (2002) also emphasizes the importance of involving children in data collection. Children can document their observations using drawings and short written descriptions, such as cartoon-like flowcharts.
+
+After the session, compare children's notes with adults' notes and identify overlapping observations, differences in perspectives, and insights that adults may have overlooked. This approach helps ensure that children's perspectives are meaningfully represented in the research and design process.
  
 ## Techniques
 
