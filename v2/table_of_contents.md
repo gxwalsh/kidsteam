@@ -8,9 +8,9 @@ Table of Contents – Co-Design Toolkit Guide
 ### ii.	Researchers
 ## b.	Prepping your mindset - Nkiruka
 # III.	Planning the Research Study
-## a.	Who’s who
-### i.	Roles
-#### 1.	Notetaking
+## a.	Who’s who - Amy
+### i.	Roles  
+#### 1.	Notetaking 
 ## b.	Designing good prompts
 ## c.	Expectations of children
 ### i.	They only need to know how to be children
