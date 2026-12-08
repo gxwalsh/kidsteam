@@ -22,7 +22,7 @@ Quiet participants are almost guaranteed in every group. This could be due to th
 
 - Give each participant a task
 
-&#x20;     This encourages teamwork and lets participants also feel they've contributed directly the the end design.
+&#x20;     This encourages teamwork and lets participants also feel they've contributed directly to the end design.
 
 - Have casual conversations
 
