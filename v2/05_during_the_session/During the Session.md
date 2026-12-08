@@ -4,6 +4,20 @@
 ## a.	Be flexible
 Deciding to plan and execute a codesign session with children is a layered process and thus, all might not go as planned, especially during the session. More likely than not, you're meeting the participants for the first time and therefore a positive rapport and flexibility is needed before moving forward. You'll need to quickly glean personalities and understand comfort levels, in order to set the tone for a great and productive codesign session. Specifically, Allison Druin's research paper, "The Role of Children in the Design of New Technology" shares that having "snack time" during the first 15 minutes and immediately jumping into ideas generation with children can begin to break down barriers and provide a sturdy foundation for intergenerational design. (Druin)
 
+A session rarely goes exactly as planned, and it doesn't need to. Kids arrive late, adults get pulled away, supplies might run short, and a technique that looked great may feel different in the room setting. As a researcher it is good idea to start your plan as a starting point, not a script. 
+
+Deciding to plan and execute a codesign session with children is a layered process and thus, all might not go as planned, especially during the session. More likely than not, you're meeting the participants for the first time and therefore a positive rapport and flexibility is needed before moving forward. You'll need to quickly glean personalities and understand comfort levels, in order to set the tone for a great and productive codesign session. (Druin)
+
+What to do: 
+Sit and eat together at the same level with the kids. Talk to the participants about anything except the design work. 
+Move to the meeting spot, sit in a circle, introduce new co-designers, ask the Question of the Day, then state the design task. 
+For the session question of the day was "Where was the last place you visited with your family?"
+Split into groups with 2 adults in each group. Start using the chosen technique as a codesigner. 
+Each group are given supplies of different categories such as legos, paper, markers, and sticky materials instead of fancy materials.
+Then the group builds a low-tech prototype using the technique. 
+
+## a.	Be flexible
+
 
 ### i.	Things can go awry
 
@@ -32,9 +46,15 @@ Quiet participants are almost guaranteed in every group. This could be due to th
 
 
 
-### ii. disruptive children
+### ii. disruptive children- Manisha
+
+The children in the co-design session sometimes shows a different behavior. Always start by asssuming the behaviour such as the child may be tired, hungry, bored, or not sure their ideas make a difference. Be open minded to when they are putting their ideas in the table. It is important to keep the tone friendly and being a good listener. If a child needs a break, let them step away briefly with an adult and welcome them without comment.
 
 ### iii. disruptive adults
+
+Adults can disrupt by taking over, correcting kids, or turning into the "teacher" role. In the pre-session huddle that every idea is honored and that adults are co-designers, not instructors. During the session, a quiet cue helps, such as handing them a note-taking role or asking them to build on a child's idea rather than add their own. 
+
+For both, the goal is to protect the group's work, not win an argument.
 
 ### iiii. other examples
 ## c.	How to talk with children as design partners
@@ -47,7 +67,10 @@ Co-design asks adults and children to work as partners. The way you talk with ch
 1. Show that you are interested. A blank "poker face" makes children under 5 quieter and less responsive. Use praise that does not steer them, such as "all of this is really helpful to see" (Kendrick, 2019).
 1. Balance is fundamental to the design partner relationship. It is least balanced when adults and children don't exchange and mix ideas, for example when adults only ask questions and write down the answers (Yip et al., 2017).
 
-### ii. Age appropriate language
+### ii. Age appropriate language- Manisha
+
+To avoid making anyone feel inferior, match your language to the youngest child in the group and maintain the same tone for both adults and children. Pose open-ended questions, such as "What would you change?" rather than "Dont you think this is better?" Consider each response to be helpful. Instead of saying "thats wrong", say "tell me more."
+
 
 #### Younger children (about ages 4 to 7)
 
