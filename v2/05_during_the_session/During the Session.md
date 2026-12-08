@@ -2,7 +2,7 @@
 # V.	During the Session
 
 ## a.	Be flexible
-Deciding to plan and execute a codesign session with children is a layered process and thus, all might not go as planned, especially during the session. More likely than not, you're meeting the participants for the first time and therefore a positive rapport and flexibility is needed before moving forward. You'll need to quickly glean personalities and understand comfort levels, in order to set the tone for a great and productive codesign session. (Druin)
+Deciding to plan and execute a codesign session with children is a layered process and thus, all might not go as planned, especially during the session. More likely than not, you're meeting the participants for the first time and therefore a positive rapport and flexibility is needed before moving forward. You'll need to quickly glean personalities and understand comfort levels, in order to set the tone for a great and productive codesign session. Specifically, Allison Druin's research paper, "The Role of Children in the Design of New Technology" shares that having "snack time" during the first 15 minutes and immediately jumping into ideas generation with children can begin to break down barriers and provide a sturdy foundation for intergenerational design. (Druin)
 
 
 ### i.	Things can go awry
@@ -102,6 +102,8 @@ Building this initial foundation of trust leads to more fruitful codesign sessio
 Borgers, N., de Leeuw, E., & Hox, J. (2000). Children as respondents in survey research: Cognitive development and response quality. *Bulletin de Méthodologie Sociologique*, *66*, 60–75. <https://www.epicentro.iss.it/okkioallasalute/documenti/letteratura_scientifica/Borghers_questionnaires%20children.pdf>
 
 de Leeuw, E. D. (2011). *Improving data quality when surveying children and adolescents: Cognitive and social development and its role in questionnaire construction and pretesting* [Report prepared for the Annual Meeting of the Academy of Finland]. <https://www.aka.fi/globalassets/tietysti1.fi/awanhat/documents/tiedostot/lapset/presentations-of-the-annual-seminar-10-12-may-2011/surveying-children-and-adolescents_de-leeuw.pdf>
+
+Druin, Allison. "The Role of Children in the Design of New Technology." Behaviour & Information Technology, vol. 21, no. 1, 2002, pp. 1–25, https://doi.org/10.1080/01449290110108659.
 
 Guha, Mona Leigh. Understanding the Social and Cognitive Experiences of Children Involved in Technology Design Processes. 2010. University of Maryland, College Park, PhD dissertation. ProQuest, www.proquest.com/openview/610c6bcc83f50134e75347ee6c2c346c.
 
