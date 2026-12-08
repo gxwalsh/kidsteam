@@ -4,6 +4,7 @@
 ## a.	Be flexible
 Deciding to plan and execute a codesign session with children is a layered process and thus, all might not go as planned, especially during the session. More likely than not, you're meeting the participants for the first time and therefore a positive rapport and flexibility is needed before moving forward. You'll need to quickly glean personalities and understand comfort levels, in order to set the tone for a great and productive codesign session. (Druin)
 
+
 ### i.	Things can go awry
 
 ## b. 	Working With Different Participants

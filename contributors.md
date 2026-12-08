@@ -2,13 +2,13 @@
 
 1. Greg Walsh, PhD
 2. Brittney Spinner  
-3.     
+3. Amy Lin    
 4.       
-5.  Gabriella Colarusso     
-6. Kamilah Shaheed ‼️       
-7. Sowmya      
-8.  Amy Lin          
-9. Nkiruka Egwim         
+5.       
+6.          
+7.       
+8.       
+9.        
 10.       
 11.       
 12.  Greg the Example   
