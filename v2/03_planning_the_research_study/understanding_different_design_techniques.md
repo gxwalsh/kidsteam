@@ -1,8 +1,8 @@
 # Understanding Different Design Techniques
 This page is to help you decide which design technique would best suit your design session.
 
-## Co-Design with Kids Website
-A great resource for **understanding co-designing techniques** is to use [_this website_](https://codesignwithkids.org/techniques/) which has them all catalogued.
+## Co-Design with Kids by Joan Ganz Cooney
+A great resource for **understanding co-designing techniques** is to use [_this website (Co-Design with Kids)_](https://codesignwithkids.org/techniques/) which has them all catalogued.
 
 Here are some techniques to help you get started:
 
@@ -17,17 +17,17 @@ Here are some techniques to help you get started:
 
 ## Generative v. Evaluative v. Iterative
 It's important to understand what you want to do with your participants.
-#### Generative
+#### Generative (Create)
 Generative means that you want your participants to **generate** or create new ideas, and take on of those to create something new.
 
-#### Evaluative 
+#### Evaluative (Opinion)
 Evaluative means that you already have a design and want your participants to **evaluate** and tell you what they think about it.
 
-#### Iterative
+#### Iterative (Add-on)
 Iterative means that you already have a design or idea that you'd like participants to **iterate** on by adding something new or improving it.
 
 ### What Stage in The Design Process Are You In?
-###### _This also correlates to the previous concept._
+###### _This is also related to the previous idea._
 Knowing what stage you're in also helps determine the best technique.
 #### Early
 When you are in the early stages of design, you may have some ideas of how you may address a problem space but you still need some research.
@@ -45,7 +45,10 @@ When you are in the late stages of design, you have done some testing of a proto
 Another way to help determine the right technique for a session is to use the ***F***ramework for ***A***nalysis and ***C***reation of ***I***ntergenerational ***T***echniques for ***P***artipatory ***D***esign ([_FACIT PD_](https://www.researchgate.net/publication/236631644_FACIT_PD_A_Framework_for_Analysis_and_Creation_of_Intergenerational_Techniques_for_Participatory_Design)).
 >  Walsh, Greg & Foss, Elizabeth & Yip, Jason & Druin, Allison. (2013). FACIT PD: A Framework for Analysis and Creation of Intergenerational Techniques for Participatory Design. Conference on Human Factors in Computing Systems - Proceedings. 10.1145/2470654.2481400. 
 
-The framework states that there are ***2*** dimensions to consider for the intergerational participants, ***2*** dimensions of the design goal, and ***4*** dimensions of the techniques. This goes as follows:
+The framework says that there are **2 dimensions** to consider for **participants**, **2 dimensions** of the **design goal**, and **4 dimensions** of the **techniques**. 
+
+This can be broken down like....
+
 #### Intergenerational Participants
 1. Partner Experience
 2. Need for Accommodation 
@@ -62,7 +65,10 @@ The framework states that there are ***2*** dimensions to consider for the inter
 ##### Partner Experience
 Refers to how much expertise a participant needs to participate in the activity. While all techniques should be able to accommodate all skill levels, this dimension ranges from those who've never done a session to highly experienced co-designers.
 
-_***Note: This may also go hand-in-hand with accommodation for special need participants**_ 
+_**Note: This may also go hand-in-hand with accommodation for special need participants**_ 
+
+![aaa](<img src="https://github.com/user-attachments/assets/11111111-2222-4333-8444-555555555555">
+)
 
 ![Spectrum of Experience](https://www.researchgate.net/profile/Elizabeth-Foss-2/publication/236631644/figure/fig1/AS:299361100681218@1448384656547/The-spectrum-of-the-partner-experience-dimension.png)
 
