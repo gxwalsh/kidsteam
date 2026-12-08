@@ -67,9 +67,6 @@ Refers to how much expertise a participant needs to participate in the activity.
 
 _**Note: This may also go hand-in-hand with accommodation for special need participants**_ 
 
-![aaa](<img src="https://github.com/user-attachments/assets/11111111-2222-4333-8444-555555555555">
-)
-
 ![Spectrum of Experience](https://www.researchgate.net/profile/Elizabeth-Foss-2/publication/236631644/figure/fig1/AS:299361100681218@1448384656547/The-spectrum-of-the-partner-experience-dimension.png)
 
 ##### Need for Accommodation
