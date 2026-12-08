@@ -49,15 +49,15 @@ Quiet participants are almost guaranteed in every group. This could be due to th
 
 The children in the co-design session sometimes shows a different behavior. Always start by asssuming the behaviour such as the child may be tired, hungry, bored, or not sure their ideas make a difference. Be open minded to when they are putting their ideas in the table. It is important to keep the tone friendly and being a good listener. If a child needs a break, let them step away briefly with an adult and welcome them without comment. Some children may become distracted, interrupt others, or have difficulty remaining engaged throughout the activity.
 
-Redirect attention respectfully without embarrassing the child.
+- Redirect attention respectfully without embarrassing the child.
 
-Provide clear and simple instructions.
+- Provide clear and simple instructions.
 
-Break longer activities into smaller tasks.
+- Break longer activities into smaller tasks.
 
-Offer opportunities for movement and hands-on participation.
+- Offer opportunities for movement and hands-on participation.
 
-Identify whether the behavior may be connected to boredom, confusion, or frustration.
+- Identify whether the behavior may be connected to boredom, confusion, or frustration.
 
 Example 1: Talking while instructions are being given
 - Situation: A child continues talking to a friend while the researcher explains the activity.
