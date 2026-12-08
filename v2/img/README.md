@@ -3,7 +3,7 @@ Images go in this folder.
 Name them in this format:
 
 ```
-firstword_secondword_thirdword_etc.png
+firstword-secondword-thirdword-etc.png
 ```
 
 Use the alt description to keep it accessible.
