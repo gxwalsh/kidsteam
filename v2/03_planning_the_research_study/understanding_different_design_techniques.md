@@ -67,45 +67,45 @@ Refers to how much expertise a participant needs to participate in the activity.
 
 _**Note: This may also go hand-in-hand with accommodation for special need participants**_ 
 
-![Spectrum of Experience](https://www.researchgate.net/profile/Elizabeth-Foss-2/publication/236631644/figure/fig1/AS:299361100681218@1448384656547/The-spectrum-of-the-partner-experience-dimension.png)
+<img width="482" height="150" alt="The-spectrum-of-the-partner-experience-dimension" src="https://github.com/user-attachments/assets/d6bc315a-3dfc-4ba5-a24e-2ad4179eff75" />
 
 ##### Need for Accommodation
 Refers to the age and cognitive ability of the participants. This will determine wether or not you may need to modify your technique of choice so that it will better suit their needs so they can be properly included. 
 
 _***Note: This is especially important for special need participants and may affect other criteria in FACIT PD**_ 
 
-![Spectrum of Accommodation](https://www.researchgate.net/profile/Elizabeth-Foss-2/publication/236631644/figure/fig3/AS:299361100681220@1448384656661/The-spectrum-of-the-design-space-dimension.png)
+<img width="482" height="96" alt="The-spectrum-of-the-accomodations-dimension" src="https://github.com/user-attachments/assets/0f280dcd-0d4f-4092-b97b-5079911f6c93" />
 
 ##### Design Space
 Refers to how specifically the design problem is defined. Non specific problems means the design space can be a variety of things like computer-based, app design or technology.
 
-![Spectrum of Design Space](https://www.researchgate.net/profile/Elizabeth-Foss-2/publication/236631644/figure/fig5/AS:299361100681223@1448384656758/The-spectrum-of-the-cost-dimension.png)
+<img width="482" height="150" alt="The-spectrum-of-the-design-space-dimension" src="https://github.com/user-attachments/assets/a4704655-3873-45ea-8f85-ef503ef1c95e" />
 
 ##### Maturity of the Design
 Refers to how far along the current design is in the overall design process: _Early_, _Mid_, or _Late_
 
 _**See Section: What Stage in The Design Process Are You In?**_
 
-![Spectrum of Maturity](https://www.researchgate.net/profile/Elizabeth-Foss-2/publication/236631644/figure/fig2/AS:299361100681219@1448384656596/The-spectrum-of-the-partner-ability-dimension.png)
+<img width="482" height="150" alt="The-spectrum-of-the-maturity-of-design-dimension" src="https://github.com/user-attachments/assets/cdf694ed-341c-4bc6-865e-d2cec781896e" />
 
 ##### Cost
 Refers to the financial price of the materials needed to facilitate a technique.
 
-![Spectrum of Cost](https://www.researchgate.net/profile/Elizabeth-Foss-2/publication/236631644/figure/fig4/AS:299361100681222@1448384656711/The-spectrum-of-the-maturity-of-design-dimension-Dimensions-of-the-Technique.png)
+<img width="482" height="150" alt="The-spectrum-of-the-cost-dimension" src="https://github.com/user-attachments/assets/0f364538-2622-4a69-8806-eed3b33a726f" />
 
 ##### Portability
 Refers to the physical mobility of the technique or of the artifacts created from the technique. This literally refers to you ability to carry things around, like materials.
 
-![Spectrum of Portability](https://www.researchgate.net/profile/Elizabeth-Foss-2/publication/236631644/figure/fig6/AS:299361100681224@1448384656797/The-spectrum-of-the-portability-dimension.png)
+<img width="482" height="150" alt="The-spectrum-of-the-portability-dimension" src="https://github.com/user-attachments/assets/d1eeaf72-f240-4940-9ac6-1adbdc61106f" />
 
 ##### Technology Level
 Refers to the sophistication of the technology needed and/or used for the technique.
 
-![Spectrum of Technology](https://www.researchgate.net/profile/Elizabeth-Foss-2/publication/236631644/figure/fig7/AS:299361100681225@1448384656857/The-spectrum-of-the-technology-dimension.png)
+<img width="482" height="150" alt="The-spectrum-of-the-technology-dimension" src="https://github.com/user-attachments/assets/5d1c9f52-3b2b-4cf9-9821-d68726c940f4" />
 
 ##### Physical Interaction
 Refers to how much your participants will move around because of the technique.
 
 _***Note: This may also go hand-in-hand with accommodation for special need participants**_ 
 
-![Spectrum of Physical Interaction](https://www.researchgate.net/profile/Elizabeth-Foss-2/publication/236631644/figure/fig9/AS:299361100681227@1448384656967/Using-the-eight-dimension-of-the-framework-to-classify-two-prior-techniques-in-co-design.png)
+<img width="482" height="150" alt="The-spectrum-of-the-physical-interaction-dimension" src="https://github.com/user-attachments/assets/fc3b539e-b7b7-44d9-a2f5-29c421bb0744" />
