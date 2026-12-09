@@ -20,6 +20,13 @@ Then the group builds a low-tech prototype using the technique.
 
 ### i.	Things can go awry
 
+A co-design session can sometimes not go as planned but may still work. It cannot lose two things which is kids and adults designing together at the same level, and a record of what the kids inputs with their ideas and design. 
+
+## For example:
+
+When ideas go away you can have the note-taker capture ideas that do not make it into the final group design. They may be helpful later. Photograph artifacts, such as low-tech prototypes, before they are taken apart which will keep the Big Ideas record. 
+
+
 ## b. 	Working With Different Participants
 
 Cooperating isn't always easy, and that goes for both children and adults. While participating you may notice many different behaviors and levels of engagement. As the researcher, you may wonder how to balance between being an equal participant and guiding the design flow without heavily influence. Here are some ways of navigating certain behaviors and encouraging engagement in different participants.
@@ -71,6 +78,7 @@ Adults can disrupt by taking over, correcting kids, or turning into the "teacher
 For both, the goal is to protect the group's work, not win an argument.
 
 ### iiii. other examples
+
 ## c.	How to talk with children as design partners
 
 ### i. Establishing equality
