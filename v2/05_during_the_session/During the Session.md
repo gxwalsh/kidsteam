@@ -1,9 +1,11 @@
  
 # V.	During the Session
 
-## a.	Be flexible - Manisha
+## a.	Be flexible
 
 A session rarely goes exactly as planned, and it doesn't need to. Kids arrive late, adults get pulled away, supplies might run short, and a technique that looked great may feel different in the room setting. As a researcher it is good idea to start your plan as a starting point, not a script. 
+
+Deciding to plan and execute a codesign session with children is a layered process and thus, all might not go as planned, especially during the session. More likely than not, you're meeting the participants for the first time and therefore a positive rapport and flexibility is needed before moving forward. You'll need to quickly glean personalities and understand comfort levels, in order to set the tone for a great and productive codesign session. (Druin)
 
 What to do: 
 Sit and eat together at the same level with the kids. Talk to the participants about anything except the design work. 
@@ -12,6 +14,8 @@ For the session question of the day was "Where was the last place you visited wi
 Split into groups with 2 adults in each group. Start using the chosen technique as a codesigner. 
 Each group are given supplies of different categories such as legos, paper, markers, and sticky materials instead of fancy materials.
 Then the group builds a low-tech prototype using the technique. 
+
+## a.	Be flexible
 
 
 ### i.	Things can go awry
@@ -92,7 +96,9 @@ To avoid making anyone feel inferior, match your language to the youngest child 
 1. Use everyday words in place of adult ones. Simpler Common words work better. For example,changing "transition" to "switch" (Lampman & Lawlor, n.d.).
 
 ## d.	Interacting encouragingly with children
-Children are still learning independence and confidence and thus, it's imperative to provide support, guidance and encouragement during the codesign sessions. Often times, a child may second guess or doubt their ideas as observed during our University of Baltimore codesign session with high school students from Baltimore. When this behavior is observed, provide support and positive affirmations to encourage the students to share their ideas with confidence. Creating this supportive structure will allow research facilitators to collaborate, iterate with students and build on their initial ideas. (Spinner)
+Children are still learning independence and confidence and thus, it's imperative to provide support, guidance and encouragement during the codesign sessions. Often times, a child may second guess or doubt their ideas as observed during our University of Baltimore codesign session with high school students from Baltimore. When this behavior is observed, provide support and positive affirmations to encourage the students to share their ideas with confidence. Creating this supportive structure will allow research facilitators to collaborate, iterate with students and build on their initial ideas. 
+
+Building this initial foundation of trust leads to more fruitful codesign sessions as studied in Mona Leigh Guha's research of "Understanding the Social and Cognitive Experiences of Children Involved in Technology Design Processes". Guha's research provides evidence that breaking down power imbalances and creating a collaborative codesign environment allows children to feel more connected to adults. The children in the study viewed their school teachers as authority figures, but viewed the adults in KidsTeam as collaborators.(Guha) 
 
 ### Example Interactions
 
@@ -126,6 +132,8 @@ Children are still learning independence and confidence and thus, it's imperativ
 Borgers, N., de Leeuw, E., & Hox, J. (2000). Children as respondents in survey research: Cognitive development and response quality. *Bulletin de Méthodologie Sociologique*, *66*, 60–75. <https://www.epicentro.iss.it/okkioallasalute/documenti/letteratura_scientifica/Borghers_questionnaires%20children.pdf>
 
 de Leeuw, E. D. (2011). *Improving data quality when surveying children and adolescents: Cognitive and social development and its role in questionnaire construction and pretesting* [Report prepared for the Annual Meeting of the Academy of Finland]. <https://www.aka.fi/globalassets/tietysti1.fi/awanhat/documents/tiedostot/lapset/presentations-of-the-annual-seminar-10-12-may-2011/surveying-children-and-adolescents_de-leeuw.pdf>
+
+Guha, Mona Leigh. Understanding the Social and Cognitive Experiences of Children Involved in Technology Design Processes. 2010. University of Maryland, College Park, PhD dissertation. ProQuest, www.proquest.com/openview/610c6bcc83f50134e75347ee6c2c346c.
 
 Kendrick, A. (2019, April 28). *Usability testing with minors: 16 tips*. Nielsen Norman Group. <https://www.nngroup.com/articles/usability-testing-minors/>
 
