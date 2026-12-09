@@ -2,7 +2,7 @@
 Here's where you can find some scenarios/case studies that may be helpful with deciding on how to run a case study.
 
 ## I'm an Educator
-### Possible Problem Spaces/Design Challenge
+### Possible Problem Spaces/Design Challenges
 ###### Something you want the whole group to solve together
 * Explore how testing affects students
 * Explore new ways to engage students in lessons
@@ -31,7 +31,7 @@ Here's where you can find some scenarios/case studies that may be helpful with d
 * **Age:** What age or grade am I considering? How will that impact the session?  
 
 ## I'm a Researcher
-### Possible Problem Spaces/Design Challenge
+### Possible Problem Spaces/Design Challenges
 ###### Something you want the whole group to solve together
 * Explore new ways to conduct testing for children
 * Explore how children work in a group setting
@@ -62,7 +62,7 @@ Here's where you can find some scenarios/case studies that may be helpful with d
 * **Age:** What age am I considering? How will that impact the session?  
 
 ## I'm a Librarian
-### Possible Problem Spaces/Design Challenge
+### Possible Problem Spaces/Design Challenges
 ###### Something you want the whole group to solve together
 * Develop a kid's space or experience at the library
 * Explore how kids' feel about libraries
@@ -92,7 +92,7 @@ Here's where you can find some scenarios/case studies that may be helpful with d
 * **Age:** What age am I considering? How will that impact the session?  
 
 ## I'm a Museum Coordinator
-### Possible Problem Spaces/Design Challenge
+### Possible Problem Spaces/Design Challenges
 ###### Something you want the whole group to solve together
 * Explore how kids already engage with museums
 * Reinvent a kids' experience already at your museum
