@@ -6,11 +6,11 @@ Table of Contents – Co-Design Toolkit Guide
 ## a.	Your place in the co-design process
 ### i.	Audiences
 ### ii.	Researchers
-## b.	Prepping your mindset
+## b.	Prepping your mindset - Nkiruka
 # III.	Planning the Research Study
-## a.	Who’s who
-### i.	Roles
-#### 1.	Notetaking
+## a.	Who’s who - Amy
+### i.	Roles  
+#### 1.	Notetaking 
 ## b.	Designing good prompts
 ## c.	Expectations of children
 ### i.	They only need to know how to be children
@@ -18,18 +18,18 @@ Table of Contents – Co-Design Toolkit Guide
 ### i.	You can give ideas
 ## e.	Understanding different design techniques -Kamilah
 ## f.	Where are you in the design process?
-# IV.	Before the Session
+# IV.	Before the Session (Gabriella C.) .
 ## a.	Setting things up
 ## b.	Prepared supplies
-# V.	During the Session
+# V.	During the Session - Nkiruka
 ## a.	Be flexible
-### i.	Things can go awry
+### i.	Things can go awry 
 ## b. 	Quiet participants
 ## c.	How to act in non-conversational/evaluative design sessions
 ## d.	Interacting encouragingly with children
 # VI.	After the Session
 ## a.	Interpreting the Data
-### i.	Tying themes back to design ideas in the session
+### i.	Tying themes back to design ideas in the session (Gabriella C.)
 1.	Every idea/theme should be traceable 
 ## b.	How to document the artifacts -Kamilah
 ### i.	Take pictures

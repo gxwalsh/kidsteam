@@ -1,0 +1,4 @@
+## Expectations of children
+Children don't need any training to be good co-designers (Walsh et al. 2010). Their everyday experience of being a kid is the expertise we need in the co-design session. They do not need to be able to draw or build well, or come up with ideas that are realistic and affordable. They only need to know how to be children. 
+
+From children, we can expect crazy and impossible ideas. However, these ideas can often help uncover a real need underneath. We can also expect energy that rises and falls (Guha et al. 2004). Also, children's personalities might differ, so there are different ways of contributing, and all of them are important. Some children will talk a lot and give a lot of ideas, while others will build out their ideas quietly. All of these are important and count as data.
