@@ -20,7 +20,7 @@ Then the group builds a low-tech prototype using the technique.
 
 ### i.	Things can go awry
 
-A co-design session can sometimes not go as planned but may still work. It cannot lose two things which is kids and adults designing together at the same level, and a record of what the kids inputs with their ideas and design. 
+A co-design session can sometimes not go as planned but may still work. It cannot lose two things, which are kids and adults designing together at the same level, and a record of what the kids inputs with their ideas and design. 
 
 ## For example:
 
@@ -29,18 +29,18 @@ When ideas go away, you can have the note-taker capture ideas that do not make i
 
 ## b. 	Working With Different Participants
 
-Cooperating isn't always easy, and that goes for both children and adults. While participating you may notice many different behaviors and levels of engagement. As the researcher, you may wonder how to balance between being an equal participant and guiding the design flow without heavily influence. Here are some ways of navigating certain behaviors and encouraging engagement in different participants.
+Cooperating isn't always easy, and that goes for both children and adults. While participating, you may notice many different behaviors and levels of engagement. As the researcher, you may wonder how to balance between being an equal participant and guiding the design flow without heavy influence. Here are some ways of navigating certain behaviors and encouraging engagement in different participants.
 
 ### i.  Quiet participants
 
-Quiet participants are almost guaranteed in every group. This could be due to the individual's shyness or that other group members are more outspoken and take charge. For every participant to feel a part of the team, it's important to encourage or make space for these participants. The goal isn't to force them to be actively participants, but for them to feel comfortable to participate.
+Quiet participants are almost guaranteed in every group. This could be due to the individual's shyness or because other group members are more outspoken and take charge. For every participant to feel a part of the team, it's important to encourage or make space for these participants. The goal isn't to force them to be active participants, but for them to feel comfortable participating.
 
 - Ask or have each participant share any ideas or questions with the team.
 
 
 
 
-&#x20;     Not everyone may have ideas, but giving everyone the space to speak allows quieter participants who are shy or drowned by more assertive members a chance to share.
+&#x20;     Not everyone may have ideas, but giving everyone the space to speak allows quieter participants who are shy or drowned out by more assertive members a chance to share.
 
 - Give each participant a task
 
@@ -48,7 +48,7 @@ Quiet participants are almost guaranteed in every group. This could be due to th
 
 - Have casual conversations
 
-&#x20;     While working, don't be afraid to have casual conversations with participants. Talk about your liked and dislikes, what you ate for breakast, or a show you've seen recently. This allows everyone to feel closer and more comfortable with one another. feelings of comrodery and likeness further encourages participants to open up. 
+&#x20;     While working, don't be afraid to have casual conversations with participants. Talk about your likes and dislikes, what you ate for breakfast, or a show you've seen recently. This allows everyone to feel closer and more comfortable with one another. Feelings of camaraderie and likeness further encourage participants to open up. 
 
 
 
@@ -73,7 +73,7 @@ Example 1: Talking while instructions are being given
   
 ### iii. disruptive adults
 
-Adults can disrupt by taking over, correcting kids, or turning into the "teacher" role. In the pre-session huddle that every idea is honored and that adults are co-designers, not instructors. During the session, a quiet cue helps, such as handing them a note-taking role or asking them to build on a child's idea rather than add their own. 
+Adults can disrupt by taking over, correcting kids, or turning into the "teacher" role. In the pre-session huddle, every idea is honored, and adults are co-designers, not instructors. During the session, a quiet cue helps, such as handing them a note-taking role or asking them to build on a child's idea rather than add their own. 
 
 For both, the goal is to protect the group's work, not win an argument.
 
@@ -90,7 +90,7 @@ Co-design asks adults and children to work as partners. The way you talk with ch
 
 ### ii. Age-appropriate language
 
-To avoid making anyone feel inferior, match your language to the youngest child in the group and maintain the same tone for both adults and children. Pose open-ended questions, such as "What would you change?" rather than "Don't you think this is better?" Consider each response to be helpful. Instead of saying "thats wrong", say "tell me more."
+To avoid making anyone feel inferior, match your language to the youngest child in the group and maintain the same tone for both adults and children. Pose open-ended questions, such as "What would you change?" rather than "Don't you think this is better?" Consider each response to be helpful. Instead of saying "that's wrong", say "tell me more."
 
 
 #### Younger children (about ages 4 to 7)
