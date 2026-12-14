@@ -3,16 +3,16 @@
 
 ## a.	Be flexible
 
-A session rarely goes exactly as planned, and it doesn't need to. Kids arrive late, adults get pulled away, supplies might run short, and a technique that looked great may feel different in the room setting. As a researcher it is good idea to start your plan as a starting point, not a script. 
+A session rarely goes exactly as planned, and it doesn't need to. Kids arrive late, adults get pulled away, supplies might run short, and a technique that looked great may feel different in the room setting. As a researcher, it is a good idea to start your plan as a starting point, not a script. 
 
-Deciding to plan and execute a codesign session with children is a layered process and thus, all might not go as planned, especially during the session. More likely than not, you're meeting the participants for the first time and therefore a positive rapport and flexibility is needed before moving forward. You'll need to quickly glean personalities and understand comfort levels, in order to set the tone for a great and productive codesign session. (Druin)
+Deciding to plan and execute a codesign session with children is a layered process; all might not go as planned, especially during the session. More likely than not, you're meeting the participants for the first time, and therefore a positive rapport and flexibility is needed before moving forward. You'll need to quickly glean personalities and understand comfort levels, in order to set the tone for a great and productive codesign session. (Druin)
 
 What to do: 
 Sit and eat together at the same level with the kids. Talk to the participants about anything except the design work. 
 Move to the meeting spot, sit in a circle, introduce new co-designers, ask the Question of the Day, then state the design task. 
-For the session question of the day was "Where was the last place you visited with your family?"
+For the session, the question of the day was "Where was the last place you visited with your family?"
 Split into groups with 2 adults in each group. Start using the chosen technique as a codesigner. 
-Each group are given supplies of different categories such as legos, paper, markers, and sticky materials instead of fancy materials.
+Each group is given supplies of different categories such as legos, paper, markers, and sticky materials instead of fancy materials.
 Then the group builds a low-tech prototype using the technique. 
 
 ## a.	Be flexible
@@ -24,7 +24,7 @@ A co-design session can sometimes not go as planned but may still work. It canno
 
 ## For example:
 
-When ideas go away you can have the note-taker capture ideas that do not make it into the final group design. They may be helpful later. Photograph artifacts, such as low-tech prototypes, before they are taken apart which will keep the Big Ideas record. 
+When ideas go away, you can have the note-taker capture ideas that do not make it into the final group design. They may be helpful later. Photograph artifacts, such as low-tech prototypes, before they are taken apart which will keep the Big Ideas record. 
 
 
 ## b. 	Working With Different Participants
@@ -52,9 +52,9 @@ Quiet participants are almost guaranteed in every group. This could be due to th
 
 
 
-### ii. disruptive children- Manisha
+### ii. disruptive children
 
-The children in the co-design session sometimes shows a different behavior. Always start by asssuming the behaviour such as the child may be tired, hungry, bored, or not sure their ideas make a difference. Be open minded to when they are putting their ideas in the table. It is important to keep the tone friendly and being a good listener. If a child needs a break, let them step away briefly with an adult and welcome them without comment. Some children may become distracted, interrupt others, or have difficulty remaining engaged throughout the activity.
+The children in the co-design session sometimes show different behavior. Always start by assuming the behaviour such as the child may be tired, hungry, bored, or not sure their ideas make a difference. Be open-minded when they are putting their ideas on the table. It is important to keep the tone friendly and be a good listener. If a child needs a break, let them step away briefly with an adult and welcome them without comment. Some children may become distracted, interrupt others, or have difficulty remaining engaged throughout the activity.
 
 - Redirect attention respectfully without embarrassing the child.
 
@@ -77,7 +77,6 @@ Adults can disrupt by taking over, correcting kids, or turning into the "teacher
 
 For both, the goal is to protect the group's work, not win an argument.
 
-### iiii. other examples
 
 ## c.	How to talk with children as design partners
 
@@ -87,11 +86,11 @@ Co-design asks adults and children to work as partners. The way you talk with ch
 1. Remember that you start with the advantage. Adults have more power, influence and knowledge than children, and that imbalance does not go away on its own (Yip et al., 2017).
 1. Tell children that they are not being tested and that there are no right or wrong answers (Kendrick, 2019).
 1. Show that you are interested. A blank "poker face" makes children under 5 quieter and less responsive. Use praise that does not steer them, such as "all of this is really helpful to see" (Kendrick, 2019).
-1. Balance is fundamental to the design partner relationship. It is least balanced when adults and children don't exchange and mix ideas, for example when adults only ask questions and write down the answers (Yip et al., 2017).
+1. Balance is fundamental to the design partner relationship. It is least balanced when adults and children don't exchange and mix ideas, for example, when adults only ask questions and write down the answers (Yip et al., 2017).
 
-### ii. Age appropriate language- Manisha
+### ii. Age-appropriate language
 
-To avoid making anyone feel inferior, match your language to the youngest child in the group and maintain the same tone for both adults and children. Pose open-ended questions, such as "What would you change?" rather than "Dont you think this is better?" Consider each response to be helpful. Instead of saying "thats wrong", say "tell me more."
+To avoid making anyone feel inferior, match your language to the youngest child in the group and maintain the same tone for both adults and children. Pose open-ended questions, such as "What would you change?" rather than "Don't you think this is better?" Consider each response to be helpful. Instead of saying "thats wrong", say "tell me more."
 
 
 #### Younger children (about ages 4 to 7)
@@ -108,12 +107,12 @@ To avoid making anyone feel inferior, match your language to the youngest child 
 
     The first also hints at the answer you want, so it doubles as an example of steering.
 1. Avoid vague words such as "sometimes" or "often". Children of this age do not cope with questions that can be read in more than one way (Borgers et al., 2000; de Leeuw, 2011). A yes-or-no question about something they did works better (de Leeuw, 2011).
-1. Use everyday words in place of adult ones. Simpler Common words work better. For example,changing "transition" to "switch" (Lampman & Lawlor, n.d.).
+1. Use everyday words in place of adult ones. Simpler Common words work better. For example, changing "transition" to "switch" (Lampman & Lawlor, n.d.).
 
 ## d.	Interacting encouragingly with children
-Children are still learning independence and confidence and thus, it's imperative to provide support, guidance and encouragement during the codesign sessions. Often times, a child may second guess or doubt their ideas as observed during our University of Baltimore codesign session with high school students from Baltimore. When this behavior is observed, provide support and positive affirmations to encourage the students to share their ideas with confidence. Creating this supportive structure will allow research facilitators to collaborate, iterate with students and build on their initial ideas. 
+Children are still learning independence and confidence; thus it's imperative to provide support, guidance and encouragement during the codesign sessions. Often times, a child may second-guess or doubt their ideas as observed during our University of Baltimore codesign session with high school students from Baltimore. When this behavior is observed, provide support and positive affirmations to encourage the students to share their ideas with confidence. Creating this supportive structure will allow research facilitators to collaborate, iterate with students and build on their initial ideas. 
 
-Building this initial foundation of trust leads to more fruitful codesign sessions as studied in Mona Leigh Guha's research of "Understanding the Social and Cognitive Experiences of Children Involved in Technology Design Processes". Guha's research provides evidence that breaking down power imbalances and creating a collaborative codesign environment allows children to feel more connected to adults. The children in the study viewed their school teachers as authority figures, but viewed the adults in KidsTeam as collaborators.(Guha) 
+Building this initial foundation of trust leads to more fruitful codesign sessions as studied in Mona Leigh Guha's research of "Understanding the Social and Cognitive Experiences of Children Involved in Technology Design Processes". Guha's research provides evidence that breaking down power imbalances and creating a collaborative codesign environment allow children to feel more connected to adults. The children in the study viewed their school teachers as authority figures, but viewed the adults in KidsTeam as collaborators. (Guha) 
 
 ### Example Interactions
 
