@@ -27,3 +27,15 @@ Does something similar already exist?
 How do we make this...?
 
 What can be added?
+
+Why this instead of that?
+
+<br />
+
+## While Building
+
+I like how you made...
+
+That's a cool addition; why'd you add that?
+
+Could you help me make...?
