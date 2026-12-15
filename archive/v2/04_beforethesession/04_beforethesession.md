@@ -1,4 +1,4 @@
-Session Preparation & Logistics
+# Session Preparation & Logistics
 a. Setting Things Up (Environmental & Logistical Preparation)
 1. Physical Room Geometry & Spatial Parity
 •	Floor vs. Low-Table Layout: Arrange seating, so adult researchers and children sit at the same physical eye level (e.g., floor cushions, carpeted circles, or low tables). Avoid setup where adults stand over seated children, which reinforces classroom teacher-student power dynamics.
@@ -34,8 +34,8 @@ b. Prepared Supplies (Materials Manifest & Kit Assembly)
 •	Snacks & Refreshments: Pre-checked nut-free snacks, water, and paper goods to launch the session with the informal snack ritual.
 
 
- Pre-Flight 15-Minute Co-Design Session Setup Checklist
-Phase 1: Room Setup & Environment (15–10 Minutes Before)
+# Pre-Flight 15-Minute Co-Design Session Setup Checklist
+Phase 1: Room Setup & Environment (10-15 Minutes Before)
 ☐ Arrange seating, cushions, and tables so adults and youth are at the same eye level.
 ☐ Set aside a central area for snacks, introductions, icebreakers, and sharing prompts.
 ☐ Space prototyping workstations 6–8 feet apart to reduce background noise during recordings.
