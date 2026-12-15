@@ -1,4 +1,4 @@
-Expectations of Adults
+# Expectations of Adults
 
 The current Galactic Builders exhibit included a bin with 3D blocks where children could build space rovers. There was a small slide that kids could use to slide the rovers they built. However, the Port Discovery team reported that the 3D parts were flimsy and they came apart as they were sliding down. There was also no other activity or attraction for children to become interested and engaged in that area. 
 
@@ -8,29 +8,30 @@ However, the resulting Big Ideas that came from most of the four research groups
 
 Ideas that came from each group were:
 
-Group 1:
+### Group 1:
 
-Mechanical Race
+#### Mechanical Race
 
 A race of space rovers on different surfaces, such as a sand pit and a soft pit. This would prompt kids to work together, but they also get to learn about speed, balance, surfaces, and how different surfaces would make their rovers move faster or slower. Other features involved having a timing device that the children visiting the exhibit could use to time their races and a crank elevator.
 
-Group 2:
+### Group 2:
 
-Obstacle Course 
+#### Obstacle Course 
 
 A simulation game where two kids play at the same time, but try to solve different parts of the game. The game would encourage kids of different ages to work together by having sections that only small children can solve and certain other parts of the game that older children can solve.
 
-Group 3:
+### Group 3:
 
-3D Buddy
+#### 3D Buddy
 
 Children who visit build a 3D buddy that involved robot parts, and they can take prints of this digital buddy as a souvenir.
 
-Group 4:
+### Group 4:
 
-Climb to Mount Everest
+#### Climb to Mount Everest
 
 A multilevel trampoline with rock climbing areas, where kids would need to help each other. 
+
 
 
 Only Group 1 had ideas that were relevant to space and Galactic Builders. 
